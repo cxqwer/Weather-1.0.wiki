@@ -7,7 +7,6 @@
 ![](https://pp.vk.me/c629206/v629206280/23f2a/eKi0NMDzv20.jpg)
 ![](https://pp.vk.me/c629206/v629206280/23f69/mVlVFsywubo.jpg)
 ![](https://pp.vk.me/c629206/v629206280/23f33/VRuTWvWwXz0.jpg)
-![](https://pp.vk.me/c629206/v629206280/23f3c/ZrKUcRah-ns.jpg)
 ![](https://pp.vk.me/c629206/v629206280/23f45/dOVCVXLkjdw.jpg)
 ![](https://pp.vk.me/c629206/v629206280/23f4e/b4P7Xo9i14E.jpg)
 ![](https://pp.vk.me/c629206/v629206280/23f57/5WqSGmMj8SI.jpg)
